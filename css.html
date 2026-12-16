@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSS | Olubiwe Belief</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+<header><a class="brand" href="index.html"><b>&lt;/&gt;</b> Olubiwe Belief</a>
+<nav><a href="index.html" >Home</a> <a href="html.html" >HTML</a> <a href="css.html" aria-current="page">CSS</a> <a href="javascript.html" >JavaScript</a></nav>
+<button id="theme" aria-label="Switch colour theme">Dark mode</button></header>
+<main><small>FIELD NOTES / 02</small><h1>CSS <em>cheat sheet</em></h1>
+<p>Place declarations inside a CSS rule. The media query wraps a whole rule.</p>
+<label for="search">Search CSS notes</label>
+<input id="search" type="search" placeholder="Search by name or example">
+<p id="count" role="status">15 notes</p>
+<div class="grid">
+<article><small>NOTE 1</small><h2>color</h2><p>Set the text colour.</p>
+<code>color: navy;</code>
+<button type="button">Copy code</button></article>
+<article><small>NOTE 2</small><h2>background</h2><p>Fill the area behind an element.</p>
+<code>background: #eef4ff;</code>
+<button type="button">Copy code</button></article>
+<article><small>NOTE 3</small><h2>font-size</h2><p>Size text relative to the root font.</p>
+<code>font-size: 1.25rem;</code>
+<button type="button">Copy code</button></article>
+<article><small>NOTE 4</small><h2>font-weight</h2><p>Make important text bold.</p>
+<code>font-weight: 700;</code>
+<button type="button">Copy code</button></article>
+<article><small>NOTE 5</small><h2>line-height</h2><p>Leave space between lines of text.</p>
+<code>line-height: 1.6;</code>
+<button type="button">Copy code</button></article>
+<article><small>NOTE 6</small><h2>padding</h2><p>Add space inside the border.</p>
+<code>padding: 1rem;</code>
+<button type="button">Copy code</button></article>
+<article><small>NOTE 7</small><h2>margin</h2><p>Centre a block with a limited width.</p>
+<code>margin: 0 auto;</code>
+<button type="button">Copy code</button></article>
+<article><small>NOTE 8</small><h2>border</h2><p>Outline the edges of a card.</p>
+<code>border: 1px solid navy;</code>
+<button type="button">Copy code</button></article>
+<article><small>NOTE 9</small><h2>border-radius</h2><p>Round the corners of a box.</p>
+<code>border-radius: 16px;</code>
+<button type="button">Copy code</button></article>
+<article><small>NOTE 10</small><h2>display</h2><p>Turn a container into a flex layout.</p>
+<code>display: flex;</code>
+<button type="button">Copy code</button></article>
+<article><small>NOTE 11</small><h2>gap</h2><p>Space out flex or grid children.</p>
+<code>gap: 12px;</code>
+<button type="button">Copy code</button></article>
+<article><small>NOTE 12</small><h2>flex-wrap</h2><p>Allow flex items to move onto another line.</p>
+<code>flex-wrap: wrap;</code>
+<button type="button">Copy code</button></article>
+<article><small>NOTE 13</small><h2>max-width</h2><p>Keep a photo inside its parent.</p>
+<code>max-width: 100%;</code>
+<button type="button">Copy code</button></article>
+<article><small>NOTE 14</small><h2>grid-template-columns</h2><p>Divide a grid into two equal columns.</p>
+<code>grid-template-columns: repeat(2, 1fr);</code>
+<button type="button">Copy code</button></article>
+<article><small>NOTE 15</small><h2>@media</h2><p>Stack grid columns on narrow screens.</p>
+<code>@media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }</code>
+<button type="button">Copy code</button></article></div>
+<p><a href="https://developer.mozilla.org/en-US/docs/Web/CSS">Further reading on MDN ↗</a></p></main>
+<footer>Olubiwe Belief · Software development student <a href="#">Back to top ↑</a></footer>
+</body></html>

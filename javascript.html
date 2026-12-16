@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JavaScript | Olubiwe Belief</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+<header><a class="brand" href="index.html"><b>&lt;/&gt;</b> Olubiwe Belief</a>
+<nav><a href="index.html" >Home</a> <a href="html.html" >HTML</a> <a href="css.html" >CSS</a> <a href="javascript.html" aria-current="page">JavaScript</a></nav>
+<button id="theme" aria-label="Switch colour theme">Dark mode</button></header>
+<main><small>FIELD NOTES / 03</small><h1>JavaScript <em>cheat sheet</em></h1>
+<p>Try examples in order. Some reuse score, marks or title from earlier notes.</p>
+<label for="search">Search JavaScript notes</label>
+<input id="search" type="search" placeholder="Search by name or example">
+<p id="count" role="status">15 notes</p>
+<div class="grid">
+<article><small>NOTE 1</small><h2>const</h2><p>Name a value that will stay assigned.</p>
+<code>const pet = "Box";</code>
+<button type="button">Copy code</button></article>
+<article><small>NOTE 2</small><h2>let</h2><p>Track a number that can change.</p>
+<code>let score = 0;</code>
+<button type="button">Copy code</button></article>
+<article><small>NOTE 3</small><h2>function</h2><p>Give a reusable calculation a name.</p>
+<code>function double(n) { return n * 2; }</code>
+<button type="button">Copy code</button></article>
+<article><small>NOTE 4</small><h2>if</h2><p>Run code only when a condition is true.</p>
+<code>if (score &gt; 5) { alert("Great!"); }</code>
+<button type="button">Copy code</button></article>
+<article><small>NOTE 5</small><h2>for</h2><p>Repeat a task three times.</p>
+<code>for (let i = 1; i &lt;= 3; i++) console.log(i);</code>
+<button type="button">Copy code</button></article>
+<article><small>NOTE 6</small><h2>Array</h2><p>Store several values together.</p>
+<code>const marks = [70, 85, 90];</code>
+<button type="button">Copy code</button></article>
+<article><small>NOTE 7</small><h2>map</h2><p>Create a new array by transforming each item.</p>
+<code>marks.map(n =&gt; n + 1);</code>
+<button type="button">Copy code</button></article>
+<article><small>NOTE 8</small><h2>filter</h2><p>Keep values that pass a test.</p>
+<code>marks.filter(n =&gt; n &gt;= 80);</code>
+<button type="button">Copy code</button></article>
+<article><small>NOTE 9</small><h2>includes</h2><p>Check whether text contains a word.</p>
+<code>"web notes".includes("web");</code>
+<button type="button">Copy code</button></article>
+<article><small>NOTE 10</small><h2>trim</h2><p>Remove spaces at both ends of input.</p>
+<code>" Box ".trim();</code>
+<button type="button">Copy code</button></article>
+<article><small>NOTE 11</small><h2>querySelector</h2><p>Find the first matching element.</p>
+<code>const title = document.querySelector("h1");</code>
+<button type="button">Copy code</button></article>
+<article><small>NOTE 12</small><h2>textContent</h2><p>Change the visible heading text.</p>
+<code>title.textContent = "Welcome";</code>
+<button type="button">Copy code</button></article>
+<article><small>NOTE 13</small><h2>addEventListener</h2><p>Respond when someone clicks a button.</p>
+<code>document.querySelector("button").addEventListener("click", () =&gt; alert("Hi"));</code>
+<button type="button">Copy code</button></article>
+<article><small>NOTE 14</small><h2>classList</h2><p>Switch a CSS class on or off.</p>
+<code>document.body.classList.toggle("dark");</code>
+<button type="button">Copy code</button></article>
+<article><small>NOTE 15</small><h2>localStorage</h2><p>Save a preference in the browser.</p>
+<code>localStorage.setItem("theme", "dark");</code>
+<button type="button">Copy code</button></article></div>
+<p><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">Further reading on MDN ↗</a></p></main>
+<footer>Olubiwe Belief · Software development student <a href="#">Back to top ↑</a></footer>
+</body></html>

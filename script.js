@@ -12,15 +12,34 @@ theme.addEventListener('click', () => {
 const search = document.querySelector('#search');
 const notes = document.querySelectorAll('article');
 if (search) {
-  search.addEventListener('input', () => {
-    const term = search.value.toLowerCase().trim();
+  const clear = document.createElement('button');
+  clear.type = 'button';
+  clear.textContent = 'Clear search';
+  clear.hidden = true;
+  search.after(clear);
+
+  function filterNotes() {
+    const term = search.value.trim().toLowerCase();
+    clear.hidden = search.value.length === 0;
     let count = 0;
     for (const note of notes) {
-      note.hidden = !note.textContent.toLowerCase().includes(term);
+      const content = Array.from(note.querySelectorAll('h2, p, code'))
+        .map(part => part.textContent).join(' ').toLowerCase();
+      note.hidden = !content.includes(term);
       if (!note.hidden) count++;
     }
-    document.querySelector('#count').textContent = count ? count + ' of 15 notes' : 'No matches. Try a shorter word.';
+    document.querySelector('#count').textContent = count
+      ? count + ' of ' + notes.length + ' notes'
+      : 'No matches. Try a shorter word or clear your search.';
+  }
+
+  search.addEventListener('input', filterNotes);
+  clear.addEventListener('click', () => {
+    search.value = '';
+    filterNotes();
+    search.focus();
   });
+  filterNotes();
 }
 
 for (const note of notes) {
